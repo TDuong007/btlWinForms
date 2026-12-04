@@ -100,9 +100,9 @@
             this.lblDangNhap.ForeColor = System.Drawing.Color.MediumBlue;
             this.lblDangNhap.Location = new System.Drawing.Point(121, 69);
             this.lblDangNhap.Name = "lblDangNhap";
-            this.lblDangNhap.Size = new System.Drawing.Size(357, 40);
+            this.lblDangNhap.Size = new System.Drawing.Size(177, 40);
             this.lblDangNhap.TabIndex = 5;
-            this.lblDangNhap.Text = "Thông tin đăng nhập ";
+            this.lblDangNhap.Text = "Thông tin ";
             // 
             // txtTaiKhoan
             // 
