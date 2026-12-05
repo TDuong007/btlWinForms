@@ -106,9 +106,9 @@
             this.lblDangNhap.Location = new System.Drawing.Point(161, 86);
             this.lblDangNhap.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblDangNhap.Name = "lblDangNhap";
-            this.lblDangNhap.Size = new System.Drawing.Size(291, 55);
+            this.lblDangNhap.Size = new System.Drawing.Size(458, 55);
             this.lblDangNhap.TabIndex = 5;
-            this.lblDangNhap.Text = "dmmmmmm";
+            this.lblDangNhap.Text = "hung oc cho ngu lon";
             this.lblDangNhap.Click += new System.EventHandler(this.lblDangNhap_Click);
             // 
             // txtTaiKhoan
