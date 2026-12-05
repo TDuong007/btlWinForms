@@ -84,5 +84,10 @@ namespace btlQLSPApple
                 Application.Exit();
             }
         }
+
+        private void lblDangNhap_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
